@@ -1,0 +1,16 @@
+{
+  "name": "parcial2-ra1-linting",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Template de automatizaci\u00f3n de pruebas de linting (HTML/CSS) con GitHub Actions y Docker.",
+  "scripts": {
+    "lint:html": "htmlhint \"src/**/*.html\"",
+    "lint:css": "stylelint \"src/**/*.css\"",
+    "lint": "npm run lint:html && npm run lint:css"
+  },
+  "devDependencies": {
+    "htmlhint": "^1.1.4",
+    "stylelint": "^16.9.0",
+    "stylelint-config-standard": "^36.0.0"
+  }
+}
